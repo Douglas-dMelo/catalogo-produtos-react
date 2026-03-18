@@ -1,0 +1,130 @@
+.secao {
+  background: var(--warm-white);
+  border-radius: var(--radius-lg);
+  padding: 36px;
+  box-shadow: var(--shadow-md);
+  animation: fadeInUp 0.3s ease;
+}
+
+/* HEADER */
+.cabecalho {
+  margin-bottom: 24px;
+}
+
+.label {
+  font-size: 11px;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.titulo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--espresso);
+}
+
+.subtitulo {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* ALERTA */
+.alertaSucesso {
+  background: rgba(0, 200, 120, 0.1);
+  border: 1px solid #00a86b;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+/* FORM */
+.formulario {
+  display: flex;
+  flex-direction: column;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.grupo {
+  display: flex;
+  flex-direction: column;
+}
+
+.grupoLargo {
+  grid-column: span 2;
+}
+
+.grupoCompleto {
+  grid-column: 1 / -1;
+}
+
+.rotulo {
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+/* INPUTS */
+.input,
+.textarea {
+  border: 1px solid var(--dust);
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 0.9rem;
+  transition: 0.2s;
+}
+
+.input:focus,
+.textarea:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 2px rgba(200, 150, 42, 0.2);
+}
+
+.inputErro {
+  border-color: red;
+}
+
+.mensagemErro {
+  font-size: 0.75rem;
+  color: red;
+}
+
+/* BOTÕES */
+.acoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.botaoPrimario {
+  background: var(--espresso);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.botaoPrimario:hover {
+  background: var(--gold);
+}
+
+.botaoSecundario {
+  border: 1px solid var(--dust);
+  background: transparent;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* RESPONSIVO */
+@media (max-width: 640px) {
+  .grade {
+    grid-template-columns: 1fr;
+  }
+}

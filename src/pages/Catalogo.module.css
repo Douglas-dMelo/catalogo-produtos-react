@@ -1,0 +1,249 @@
+.pagina {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Header ─────────────────────────────────── */
+.header {
+  background: var(--espresso);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 6px 30px rgba(26, 18, 8, 0.35);
+}
+
+.headerConteudo {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 32px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* 🔥 NOVA LOGO */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logoIcone {
+  font-size: 22px;
+}
+
+.logoTexto h1 {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--cream);
+  margin: 0;
+  line-height: 1;
+}
+
+.logoTexto p {
+  font-size: 0.7rem;
+  color: var(--dust);
+  opacity: 0.7;
+  letter-spacing: 0.08em;
+}
+
+/* 🔥 BOTÃO MELHORADO */
+.botaoNovoHeader {
+  background: linear-gradient(135deg, var(--gold), var(--gold-light));
+  color: var(--espresso);
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.botaoNovoHeader:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(200, 150, 42, 0.3);
+}
+
+/* ── Main ───────────────────────────────────── */
+.main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 32px 60px;
+  width: 100%;
+  flex: 1;
+}
+
+/* ── Hero ───────────────────────────────────── */
+.hero {
+  padding: 56px 0 40px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+  border-bottom: 1px solid var(--dust);
+  margin-bottom: 40px;
+}
+
+.heroLabel {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+
+.heroTitulo {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 5vw, 4rem);
+  font-weight: 900;
+  line-height: 1;
+  color: var(--espresso);
+}
+
+.heroTitulo em {
+  color: var(--gold);
+}
+
+.heroSubtitulo {
+  font-size: 0.95rem;
+  color: var(--muted);
+  max-width: 360px;
+}
+
+/* ── Stats ─────────────────────────────────── */
+.heroStats {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.statNumero {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.statRotulo {
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* ── Form ─────────────────────────────────── */
+.formularioContainer {
+  margin-bottom: 40px;
+  animation: fadeInUp 0.3s ease;
+}
+
+/* ── Busca (UPGRADE) ───────────────────────── */
+.barraBusca {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.buscaWrapper {
+  position: relative;
+  flex: 1;
+  max-width: 420px;
+}
+
+.buscaIcone {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0.6;
+}
+
+.buscaInput {
+  width: 100%;
+  background: white;
+  border: 1px solid var(--dust);
+  border-radius: 14px;
+  padding: 12px 40px 12px 40px;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+}
+
+.buscaInput:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(200,150,42,0.15);
+}
+
+.buscaLimpar {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+/* ── Grid ─────────────────────────────────── */
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 28px;
+}
+
+/* ── Hover efeito premium */
+.grade > div {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.grade > div:hover {
+  transform: translateY(-6px);
+}
+
+/* ── Vazio ────────────────────────────────── */
+.vazio {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.botaoNovoPrimario {
+  background: var(--espresso);
+  color: white;
+  border-radius: 8px;
+  padding: 12px 24px;
+  transition: 0.2s;
+}
+
+.botaoNovoPrimario:hover {
+  background: var(--gold);
+}
+
+/* ── Footer ───────────────────────────────── */
+.footer {
+  border-top: 1px solid var(--dust);
+  padding: 24px;
+  text-align: center;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+/* ── Responsivo ───────────────────────────── */
+@media (max-width: 768px) {
+  .headerConteudo { padding: 0 20px; }
+  .main { padding: 0 20px; }
+
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .grade {
+    grid-template-columns: 1fr;
+  }
+}
